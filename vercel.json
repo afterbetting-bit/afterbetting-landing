@@ -32,6 +32,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/rebuild-finances-after-gambling",
+      "destination": "/blog/gambling-debt",
+      "permanent": true
+    },
+    {
       "source": "/nl/blog/gokschuld-aflossen",
       "destination": "/nl/blog/hoe-stop-ik-met-gokken-met-schulden",
       "permanent": true

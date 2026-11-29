@@ -124,16 +124,6 @@
   </url>
 
   <url>
-    <loc>https://afterbetting.com/blog/rebuild-finances-after-gambling</loc>
-    <lastmod>2026-10-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://afterbetting.com/nl/blog/hoe-stop-ik-met-gokken-met-schulden"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://afterbetting.com/blog/rebuild-finances-after-gambling"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://afterbetting.com/blog/rebuild-finances-after-gambling"/>
-  </url>
-
-  <url>
     <loc>https://afterbetting.com/blog/sleep-after-stopping-gambling</loc>
     <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -236,8 +226,8 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://afterbetting.com/nl/blog/hoe-stop-ik-met-gokken-met-schulden"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://afterbetting.com/blog/rebuild-finances-after-gambling"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://afterbetting.com/blog/rebuild-finances-after-gambling"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afterbetting.com/blog/gambling-debt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afterbetting.com/blog/gambling-debt"/>
   </url>
 
   <url>
@@ -909,5 +899,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://afterbetting.com/blog/turn-off-gambling-block"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://afterbetting.com/blog/turn-off-gambling-block"/>
+  </url>
+  <url>
+    <loc>https://afterbetting.com/blog/gambling-debt</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://afterbetting.com/nl/blog/hoe-stop-ik-met-gokken-met-schulden"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afterbetting.com/blog/gambling-debt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afterbetting.com/blog/gambling-debt"/>
   </url>
 </urlset>
