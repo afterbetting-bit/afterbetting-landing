@@ -62,7 +62,7 @@ That number grows every day you do not gamble. Every week that passes is a week 
 
 ### If you have debt
 
-Put what you no longer lose towards your debt first. I lived on a fixed amount every month and everything above that went to my debt. For almost two years. The whole story is in [how I paid off my gambling debt](https://afterbetting.com/blog/paid-off-gambling-debt). For a wider plan, read [rebuilding your finances after gambling](https://afterbetting.com/blog/rebuild-finances-after-gambling).
+Put what you no longer lose towards your debt first. I lived on a fixed amount every month and everything above that went to my debt. For almost two years. The whole story is in [how I paid off my gambling debt](https://afterbetting.com/blog/paid-off-gambling-debt). For a wider plan, read [rebuilding your finances after gambling](https://afterbetting.com/blog/gambling-debt).
 
 If your debt is too big to handle alone, get free debt advice. In the UK, StepChange and National Debtline are free. In the US, look for a nonprofit credit counselling agency.
 
