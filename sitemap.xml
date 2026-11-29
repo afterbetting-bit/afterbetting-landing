@@ -87,7 +87,7 @@
 
   <url>
     <loc>https://afterbetting.com/blog/does-self-exclusion-work-gambling</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://afterbetting.com/nl/blog/zelfuitsluiting-gokken-werkt-het"/>
@@ -493,7 +493,7 @@
   </url>
   <url>
     <loc>https://afterbetting.com/blog/block-gambling-sites-and-payments</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://afterbetting.com/nl/blog/goksites-blokkeren"/>
@@ -901,5 +901,13 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://afterbetting.com/nl/blog/gokreclame-blokkeren"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://afterbetting.com/blog/stop-gambling-emails-and-ads"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://afterbetting.com/blog/stop-gambling-emails-and-ads"/>
+  </url>
+  <url>
+    <loc>https://afterbetting.com/blog/turn-off-gambling-block</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afterbetting.com/blog/turn-off-gambling-block"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afterbetting.com/blog/turn-off-gambling-block"/>
   </url>
 </urlset>
