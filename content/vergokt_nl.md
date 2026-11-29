@@ -62,7 +62,7 @@ Dat getal groeit elke dag dat je niet gokt. Elke week die voorbijgaat, is een we
 
 ### Als je schulden hebt
 
-Zet wat je niet meer vergokt eerst op je schuld. Ik leefde van een vast bedrag per maand en alles daarboven ging naar mijn schuld. Bijna twee jaar lang. Het hele verhaal staat in [van 40k gokschuld naar nul](https://afterbetting.com/nl/blog/van-gokschuld-naar-nul). Een stappenplan vind je in [gokschuld aflossen](https://afterbetting.com/nl/blog/gokschuld-aflossen).
+Zet wat je niet meer vergokt eerst op je schuld. Ik leefde van een vast bedrag per maand en alles daarboven ging naar mijn schuld. Bijna twee jaar lang. Het hele verhaal staat in [van 40k gokschuld naar nul](https://afterbetting.com/nl/blog/van-gokschuld-naar-nul). Een stappenplan vind je in [gokschuld aflossen](https://afterbetting.com/nl/blog/hoe-stop-ik-met-gokken-met-schulden).
 
 Zijn je schulden te groot om zelf op te lossen? Je gemeente heeft gratis schuldhulpverlening. Je kunt je zelf aanmelden.
 

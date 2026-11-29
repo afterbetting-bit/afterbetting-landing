@@ -32,6 +32,11 @@
       "permanent": true
     },
     {
+      "source": "/nl/blog/gokschuld-aflossen",
+      "destination": "/nl/blog/hoe-stop-ik-met-gokken-met-schulden",
+      "permanent": true
+    },
+    {
       "source": "/nl/blog/gokverslaving-herkennen",
       "destination": "/nl/blog/gokverslaving-symptomen-en-kenmerken",
       "permanent": true
